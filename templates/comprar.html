@@ -1,0 +1,12 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Comprar {{ producto.nombre }}</title>
+</head>
+<body>
+    <h1>Comprar {{ producto.nombre }}</h1>
+    <p>Precio: ${{ producto.precio }}</p>
+    <p>Producto listo para simular pago.</p>
+    <a href="{% url 'index' %}">Volver a productos</a>
+</body>
+</html>

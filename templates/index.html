@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Productos</title>
+</head>
+<body>
+    <h1>Productos disponibles</h1>
+    <ul>
+        {% for producto in productos %}
+            <li>
+                <strong>{{ producto.nombre }}</strong> - ${{ producto.precio }} <br>
+                {% if producto.imagen %}
+                    <img src="{{ producto.imagen.url }}" width="150"><br>
+                {% endif %}
+                <a href="{% url 'comprar_producto' producto.id %}">Comprar</a>
+            </li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
